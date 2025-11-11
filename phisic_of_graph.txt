@@ -10,11 +10,7 @@ Comsol all
 
 ss sdfsfsfs
 
-<<<<<<< HEAD
-ssss
-=======
-fffffffffffffffff fffffffffffffffffffffffffffffff
->>>>>>> iss2
+
 0.001                     0.8676266640508783
 0.001                     0.8676266640508783
 0.0015                    0.9048736718177033
